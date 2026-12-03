@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Business Empire Simulator",
+  "short_name": "Business Empire",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    { "src": "icons/bes-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/bes-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/bes-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
